@@ -1,4 +1,4 @@
-# Suwon Chinese International School — Website Starter
+# Suwon Chinese International School — 
 
 A responsive static website built with plain HTML, CSS and JavaScript.
 
